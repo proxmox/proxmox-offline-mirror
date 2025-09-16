@@ -1,3 +1,16 @@
+rust-proxmox-offline-mirror (0.6.8) bookworm; urgency=medium
+
+  * partially-fix #5958: doc: add additional example for debug packages.
+
+  * add support for ceph squid 19.x release.
+
+  * require new enough proxmox-apt to ensure mirroring the trixie security
+    repo works.
+
+  * various dependency updates.
+
+ -- Proxmox Support Team <support@proxmox.com>  Tue, 16 Sep 2025 16:43:08 +0200
+
 rust-proxmox-offline-mirror (0.6.7) bookworm; urgency=medium
 
   * pool: fix check for empty directory when unlinking files
